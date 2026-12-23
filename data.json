@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:14:17.583400+00:00",
+ "updated": "2026-12-23T19:44:43.174233+00:00",
  "failed": [
   "RPSC",
   "RSSB",
@@ -14,7 +14,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 2
   },
   {
    "title": "RECRUITMENT EXAMS",
@@ -22,7 +22,22 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "",
+    "start_date": "",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "",
+    "salary": "",
+    "selection": "",
+    "documents": "",
+    "syllabus": "",
+    "procedure": "",
+    "summary": ""
+   }
   },
   {
    "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
@@ -30,7 +45,22 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "2026-12-30",
+    "start_date": "2026-11-30",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "Specialist Cadre Officers (Rajbhasha Adhikari (JMGS-I))",
+    "salary": "",
+    "selection": "",
+    "documents": "Photograph & Signature",
+    "syllabus": "",
+    "procedure": "1. 'Click here for New Registration' पर क्लिक करके नया रजिस्ट्रेशन करें।\n2. रजिस्ट्रेशन नंबर और पासवर्ड के जरिए लॉगिन करें।\n3. फॉर्म भरें और जरूरी दस्तावेज (फोटो, हस्ताक्षर आदि) अपलोड करें।\n4. 30/12/2026 तक ऑनलाइन फीस का भुगतान करें।\n5. 14/01/2027 से पहले अपने एप्लीकेशन फॉर्म का प्रिंट आउट निकाल लें।",
+    "summary": "Recruitment of Specialist Cadre Officers (Rajbhasha Adhikari (JMGS-I)) on Regular Basis (Advt No. CRPD/SCO/2026-27/32): ऑनलाइन आवेदन 30/11/2026 से शुरू होंगे और अंतिम तिथि 30/12/2026 है।"
+   }
   },
   {
    "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
@@ -38,7 +68,23 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "2026-12-24",
+    "start_date": "2026-12-04",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "ऑफिसर्स ग्रेड 'A' (Direct Recruit-DR) (On Probation-OP) (General) - Combined Seniority Group (CSG) Cadre",
+    "salary": "",
+    "selection": "",
+    "documents": "फोटोग्राफ एवं हस्ताक्षर की स्कैन कॉपी",
+    "syllabus": "",
+    "procedure": "1. 'Click here for New Registration' पर क्लिक कर बेसिक डिटेल्स भरकर रजिस्ट्रेशन करें। 2. रजिस्ट्रेशन नंबर और पासवर्ड के जरिए लॉगिन करें। 3. आवेदन फॉर्म पूरा भरें और जरूरी फोटो व हस्ताक्षर अपलोड करें। 4. ऑनलाइन आवेदन शुल्क का भुगतान करें। 5. फाइनल सबमिट करने के बाद आवेदन पत्र का प्रिंट निकालें।",
+    "summary": "CSG कैडर में ऑफिसर्स ग्रेड 'A' भर्ती 2026: ऑनलाइन आवेदन 04 दिसंबर 2026 से शुरू होकर 24 दिसंबर 2026 तक भरे जाएंगे। आवेदन प्रिंट करने की अंतिम तिथि 10 जनवरी 2027 है।"
+   },
+   "reminded": true
   },
   {
    "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
@@ -46,7 +92,22 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "2027-01-04",
+    "start_date": "2026-12-05",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "सहायक कार्यकारी अभियंता (मैकेनिकल), सहायक कार्यकारी अभियंता (सिविल) और सहायक यातायात प्रबंधक ग्रेड-I",
+    "salary": "",
+    "selection": "",
+    "documents": "",
+    "syllabus": "",
+    "procedure": "1. 'Click here for New Registration' पर क्लिक कर नया पंजीकरण करें। 2. रजिस्ट्रेशन नंबर व पासवर्ड से लॉगिन करें। 3. आवेदन फॉर्म में विवरण भरें। 4. ऑनलाइन आवेदन शुल्क का भुगतान कर फॉर्म सबमिट करें और प्रिंट लें।",
+    "summary": "सहायक कार्यकारी अभियंता (मैकेनिकल/सिविल) एवं सहायक यातायात प्रबंधक ग्रेड-I भर्ती के लिए ऑनलाइन आवेदन 05 दिसंबर 2026 से 04 जनवरी 2027 तक स्वीकार किए जाएंगे।"
+   }
   },
   {
    "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
@@ -54,7 +115,23 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "2026-12-25",
+    "start_date": "2026-12-05",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "साइबर सुरक्षा विशेषज्ञ (अनुबंध आधार पर)",
+    "salary": "",
+    "selection": "",
+    "documents": "स्कैन की गई फोटो और हस्ताक्षर",
+    "syllabus": "",
+    "procedure": "1. 'Click here for New Registration' पर क्लिक करके नया रजिस्ट्रेशन करें। 2. फॉर्म में अपनी आवश्यक जानकारी भरें। 3. फोटो और हस्ताक्षर अपलोड करें। 4. ऑनलाइन आवेदन शुल्क का भुगतान कर फॉर्म सबमिट करें।",
+    "summary": "साइबर सुरक्षा विशेषज्ञों (अनुबंध आधार) की भर्ती के लिए ऑनलाइन पंजीकरण 05 दिसंबर 2026 से शुरू होकर 25 दिसंबर 2026 तक चलेगा।"
+   },
+   "reminded": true
   },
   {
    "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
@@ -62,7 +139,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 2
   },
   {
    "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
@@ -70,7 +147,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 2
   },
   {
    "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
