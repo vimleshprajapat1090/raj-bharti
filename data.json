@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:44:43.174233+00:00",
+ "updated": "2026-12-23T23:57:36.492575+00:00",
  "failed": [
   "RPSC",
   "RSSB",
@@ -14,7 +14,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 2
+   "tries": 3
   },
   {
    "title": "RECRUITMENT EXAMS",
@@ -139,7 +139,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 2
+   "tries": 3
   },
   {
    "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
@@ -147,42 +147,104 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 2
+   "tries": 2,
+   "ai": {
+    "last_date": "2026-12-31",
+    "start_date": "2026-12-12",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "जूनियर ऑफिसर (क्लेरिकल ग्रेड)",
+    "salary": "",
+    "selection": "",
+    "documents": "फोटोग्राफ और हस्ताक्षर",
+    "syllabus": "",
+    "procedure": "1. 'Click here for New Registration' पर क्लिक कर नया पंजीकरण करें। 2. आवश्यक विवरण भरें। 3. फोटो और हस्ताक्षर अपलोड करें। 4. ऑनलाइन शुल्क का भुगतान करें। 5. आवेदन फॉर्म सबमिट करें और प्रिंटआउट निकाल लें।",
+    "summary": "जूनियर ऑफिसर्स (क्लेरिकल ग्रेड) भर्ती के लिए ऑनलाइन आवेदन 12/12/2026 से शुरू होंगे और आवेदन करने की अंतिम तिथि 31/12/2026 (शाम 5:00 बजे तक) है।"
+   }
   },
   {
    "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
    "url": "https://ibpsreg.ibps.in/bomgeooct26/",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "ai": {
+    "last_date": "2026-12-31",
+    "start_date": "2026-12-16",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "जनरलिस्ट ऑफिसर्स स्केल II (Generalist Officers in Scale II)",
+    "salary": "",
+    "selection": "",
+    "documents": "स्कैन किया हुआ फोटोग्राफ एवं हस्ताक्षर",
+    "syllabus": "",
+    "procedure": "1. आधिकारिक पोर्टल पर 'Click here for New Registration' पर क्लिक करके पंजीकरण करें। 2. आवेदन पत्र में मांगी गई जानकारी भरें। 3. फोटोग्राफ और हस्ताक्षर अपलोड करें। 4. ऑनलाइन शुल्क का भुगतान कर फॉर्म सबमिट करें और प्रिंट निकालें।",
+    "summary": "जनरलिस्ट ऑफिसर्स स्केल II भर्ती (प्रोजेक्ट 2026-27) के लिए ऑनलाइन आवेदन 16 दिसंबर 2026 से शुरू होकर 31 दिसंबर 2026 तक चलेंगे। आवेदन प्रिंट करने की अंतिम तिथि 15 जनवरी 2027 है।"
+   }
   },
   {
    "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
    "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "ai": {
+    "last_date": "2027-01-02",
+    "start_date": "2026-12-19",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "विभिन्न पद (Recruitment of Various Posts)",
+    "salary": "",
+    "selection": "",
+    "documents": "फोटोग्राफ और हस्ताक्षर (Photograph & Signature)",
+    "syllabus": "",
+    "procedure": "1. पोर्टल पर 'Click here for New Registration' लिंक पर क्लिक करके पंजीकरण करें। 2. आवश्यक विवरण भरें। 3. फोटो और हस्ताक्षर अपलोड करें। 4. ऑनलाइन आवेदन शुल्क का भुगतान करें और फॉर्म का प्रिंट निकाल लें।",
+    "summary": "विभिन्न पदों पर भर्ती के लिए ऑनलाइन आवेदन 19 दिसंबर 2026 से शुरू होकर 02 जनवरी 2027 (शाम 5:00 बजे) तक भरे जा सकते हैं।"
+   }
   },
   {
    "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
    "url": "https://ibpsreg.ibps.in/ippblmay26/",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
    "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
    "url": "https://ibpsreg.ibps.in/rcflocedec26/",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "ai": {
+    "last_date": "2027-01-06",
+    "start_date": "2026-12-23",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "ऑपरेटर (केमिकल) ट्रेनी / Operator (Chemical) Trainee",
+    "salary": "",
+    "selection": "",
+    "documents": "फोटो और हस्ताक्षर (Photograph & Signature)",
+    "syllabus": "",
+    "procedure": "1. वेबसाइट पर जाकर 'Click here for New Registration' पर क्लिक करें। 2. अपनी आवश्यक जानकारी भरकर पंजीकरण पूरा करें। 3. फोटो और हस्ताक्षर अपलोड करें। 4. ऑनलाइन आवेदन शुल्क का भुगतान करें। 5. आवेदन फॉर्म सबमिट कर उसका प्रिंटआउट सुरक्षित रख लें।",
+    "summary": "ऑपरेटर (केमिकल) ट्रेनी पद के लिए ऑनलाइन आवेदन 23 दिसंबर 2026 से शुरू होकर 06 जनवरी 2027 तक भरे जाएंगे। आवेदन पत्र प्रिंट करने की अंतिम तिथि 21 जनवरी 2027 है।"
+   }
   },
   {
    "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
