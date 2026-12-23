@@ -1,0 +1,195 @@
+{
+ "updated": "2026-12-23T13:14:17.583400+00:00",
+ "failed": [
+  "RPSC",
+  "RSSB",
+  "Rajasthan Police",
+  "Rajasthan High Court",
+  "RRB Ajmer"
+ ],
+ "items": [
+  {
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "RECRUITMENT EXAMS",
+   "url": "https://www.ibps.in/index.php/recruitment/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nseclnove26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23",
+   "tries": 1
+  },
+  {
+   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+   "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+   "url": "https://ibpsreg.ibps.in/ippblmay26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+   "url": "https://www.ibps.in/index.php/careers/",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+   "source": "IBPS",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Recruitment Representation on Question Papers",
+   "url": "https://upsc.gov.in/recruitment-representation-on-question-papers/",
+   "source": "UPSC",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Provisional Answer Key",
+   "url": "https://upsc.gov.in/recruitment-tests/provisional-answer-key/",
+   "source": "UPSC",
+   "kind": "card",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Result Details",
+   "url": "https://upsc.gov.in/recruitment-tests/result-details/",
+   "source": "UPSC",
+   "kind": "result",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Cut-off Marks",
+   "url": "https://upsc.gov.in/recruitment-tests/cut-off-marks/",
+   "source": "UPSC",
+   "kind": "result",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Schedule for Recruitment Tests and Interviews",
+   "url": "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+   "source": "UPSC",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Recruitment Cases kept on hold on account of Pending Litigations",
+   "url": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
+   "source": "UPSC",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Online Recruitment Application (ORA)open_in_new",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Status of Lateral Recruitment Cases (Advertisement-wise)",
+   "url": "https://upsc.gov.in/#",
+   "source": "UPSC",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Advertisements",
+   "url": "https://upsc.gov.in/advertisements/",
+   "source": "UPSC",
+   "kind": "job",
+   "found": "2026-12-23"
+  },
+  {
+   "title": "Examination Calendar",
+   "url": "https://upsc.gov.in/examination-calendar/",
+   "source": "UPSC",
+   "kind": "soon",
+   "found": "2026-12-23"
+  }
+ ]
+}

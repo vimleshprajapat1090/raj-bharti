@@ -1,0 +1,59 @@
+<!doctype html><html lang="hi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.json"><title>राज भर्ती</title>
+<style>
+:root{color-scheme:light dark;--bg:#f8f4f6;--card:#fff;--fg:#21161d;--mute:#6f606a;--pink:#9d174d;--soft:#fce7f0;--line:#eadde4}
+@media(prefers-color-scheme:dark){:root{--bg:#151014;--card:#221a20;--fg:#f5edf2;--mute:#b8a8b2;--pink:#f9a8d4;--soft:#44212f;--line:#3b2d36}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+header,main,.note{max-width:640px;margin:auto;padding:12px 16px}
+header{position:sticky;top:0;background:var(--bg);padding-top:calc(12px + env(safe-area-inset-top))}
+h1{margin:0;color:var(--pink);font-size:1.6rem}small{color:var(--mute);display:block}
+input{width:100%;box-sizing:border-box;margin:10px 0;padding:12px 16px;font:inherit;border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--fg)}
+nav{display:flex;gap:6px;overflow-x:auto}
+button{flex:1;white-space:nowrap;padding:10px 12px;font:inherit;border:0;border-radius:20px;background:var(--card);color:var(--fg)}
+button[aria-pressed=true]{background:var(--pink);color:var(--card);font-weight:700}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+h2{font-size:1.05rem;margin:6px 0;overflow-wrap:anywhere}
+.chip{display:inline-block;background:var(--soft);color:var(--pink);border-radius:12px;padding:2px 10px;margin-right:6px;font-size:.85rem;font-weight:600}
+summary{cursor:pointer;color:var(--pink);font-weight:600;padding:8px 0}
+dt{color:var(--mute);font-size:.85rem}dd{margin:0 0 8px}
+a{display:block;text-align:center;padding:11px;border-radius:12px;background:var(--pink);color:var(--card);text-decoration:none;font-weight:700}
+.note{color:var(--mute);font-size:.85rem}
+</style>
+<header><h1>राज भर्ती</h1><small id="st">जानकारी आ रही है…</small>
+<input id="q" type="search" placeholder="खोजें: पटवारी, 12th, police" aria-label="खोजें">
+<nav></nav></header>
+<main id="list"></main>
+<p class="note">यह सरकारी app नहीं है। जानकारी AI से निकाली जाती है, आवेदन से पहले official notification पढ़ें।</p>
+<script>
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+const F={start_date:"आवेदन शुरू",last_date:"Last date",exam_date:"Exam date",qualification:"योग्यता",age_limit:"आयु सीमा",fee:"फीस",posts:"पद",salary:"वेतन",selection:"चयन प्रक्रिया",documents:"Documents",syllabus:"Syllabus",procedure:"आवेदन कैसे करें",summary:"सार"};
+const txt=v=>v&&typeof v=="object"?Object.values(v).map(txt).join(", "):String(v||"");
+let D={items:[],failed:[]},X={},tab="job";
+for(const [k,n] of Object.entries({job:"भर्ती",soon:"आने वाली",card:"Admit Card",result:"Results"})){
+ const b=el("button",n);b.setAttribute("aria-pressed",k==tab);
+ b.onclick=()=>{tab=k;document.querySelectorAll("button").forEach(o=>o.setAttribute("aria-pressed",o==b));show()};
+ document.querySelector("nav").append(b)}
+function show(){
+ const q=$("q").value.toLowerCase(),today=new Date().toLocaleDateString("en-CA");
+ const rows=D.items.map(i=>({i,d:{...i.ai,...X[i.url]}})).filter(({i,d})=>i.kind==tab&&!d.hide&&!(tab=="job"&&d.last_date&&d.last_date<today)&&(i.title+" "+i.source+" "+txt(d)).toLowerCase().includes(q));
+ if(tab=="job")rows.sort((a,b)=>(a.d.last_date||"9999").localeCompare(b.d.last_date||"9999"));
+ $("list").replaceChildren(...rows.map(({i,d})=>{
+  const c=el("article"),left=Math.round((new Date(d.last_date)-new Date(today))/864e5);
+  c.append(el("span",i.source,"chip"));
+  if(left>=0)c.append(el("span",left?left+" दिन बाकी":"आज last date","chip"));
+  c.append(el("h2",i.title),el("small",d.last_date?"Last date: "+d.last_date:"मिला: "+i.found));
+  const have=Object.entries(F).filter(([k])=>txt(d[k]));
+  if(have.length){const x=el("details"),l=el("dl");for(const [k,n] of have)l.append(el("dt",n),el("dd",txt(d[k])));x.append(el("summary","पूरी जानकारी देखें"),l);c.append(x)}
+  else c.append(el("small","पूरी जानकारी official notification में देखें।"));
+  const a=el("a","Official notification खोलें");a.href=i.url;a.target="_blank";c.append(a);return c}));
+ if(!rows.length)$("list").textContent=q?"इस खोज से कुछ नहीं मिला।":"अभी इसमें कोई जानकारी नहीं है।";
+}
+$("q").oninput=show;
+const get=f=>fetch(f,{cache:"no-store"}).then(r=>r.json());
+Promise.all([get("data.json"),get("details.json").catch(()=>({}))]).then(([d,x])=>{D=d;X=x;
+ const have=new Set(D.items.map(i=>i.url));
+ for(const [url,v] of Object.entries(X))if(v.title&&!have.has(url)&&/^https?:/.test(url))D.items.unshift({url,title:v.title,kind:v.kind||"job",source:v.source||"Official",found:v.found||"हाल ही में"});
+ $("st").textContent=(d.updated?"आखिरी बदलाव: "+new Date(d.updated).toLocaleString("hi-IN"):"पहली checking बाकी है")+(d.failed.length?". जाँच नहीं हो पाई: "+d.failed.join(", "):"");show()
+}).catch(()=>$("st").textContent="जानकारी नहीं खुली। Internet देखकर दोबारा खोलें।");
+</script></html>
