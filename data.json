@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:57:36.492575+00:00",
+ "updated": "2026-12-24T00:31:15.389609+00:00",
  "failed": [
   "RPSC",
   "RSSB",
@@ -214,7 +214,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 2
   },
   {
    "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
@@ -222,7 +222,22 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "2027-01-11",
+    "start_date": "2026-12-23",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "Assistant Manager in Grade 'A' (RDBS / Rajbhasha / Protocol & Security Service)",
+    "salary": "",
+    "selection": "",
+    "documents": "Photograph & Signature",
+    "syllabus": "",
+    "procedure": "1. 'Click here for New Registration' पर क्लिक करके रजिस्ट्रेशन करें। 2. फॉर्म में आवश्यक विवरण भरें। 3. फोटो और हस्ताक्षर अपलोड करें। 4. ऑनलाइन आवेदन शुल्क का भुगतान करें। 5. आवेदन फॉर्म सबमिट करें और प्रिंट आउट निकालें।",
+    "summary": "NABARD/IBPS द्वारा असिस्टेंट मैनेजर इन ग्रेड 'A' (RDBS / राजभाषा / प्रोटोकॉल और सुरक्षा सेवा) पदों पर भर्ती। ऑनलाइन आवेदन 23/12/2026 से 11/01/2027 तक।"
+   }
   },
   {
    "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
@@ -251,21 +266,52 @@
    "url": "https://www.ibps.in/index.php/careers/",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "ai": {
+    "last_date": "",
+    "start_date": "",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "",
+    "salary": "",
+    "selection": "",
+    "documents": "",
+    "syllabus": "",
+    "procedure": "",
+    "summary": ""
+   }
   },
   {
    "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
    "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
    "source": "IBPS",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "Recruitment Representation on Question Papers",
    "url": "https://upsc.gov.in/recruitment-representation-on-question-papers/",
    "source": "UPSC",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "ai": {
+    "last_date": "",
+    "start_date": "",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "",
+    "salary": "",
+    "selection": "",
+    "documents": "",
+    "syllabus": "",
+    "procedure": "",
+    "summary": "संघ लोक सेवा आयोग (UPSC) के भर्ती परीक्षणों (Recruitment Tests) के प्रश्न पत्रों पर प्रत्यावेदन (Representation) प्रस्तुत करने से संबंधित सूचना (अपलोड तिथि: 03/04/2026)।"
+   }
   },
   {
    "title": "Provisional Answer Key",
@@ -293,21 +339,38 @@
    "url": "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
    "source": "UPSC",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
    "url": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
    "source": "UPSC",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "ai": {
+    "last_date": "",
+    "start_date": "",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "",
+    "salary": "",
+    "selection": "",
+    "documents": "Rectt_PendingLitigation_Eng_171225.pdf",
+    "syllabus": "",
+    "procedure": "",
+    "summary": "यह नोटिस संघ लोक सेवा आयोग (UPSC) द्वारा न्यायालय में लंबित मुकदमों के कारण रोके गए (ऑन होल्ड) भर्ती मामलों की सूची से संबंधित है।"
+   }
   },
   {
    "title": "Online Recruitment Application (ORA)open_in_new",
    "url": "https://upsconline.nic.in/",
    "source": "UPSC",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "Status of Lateral Recruitment Cases (Advertisement-wise)",
