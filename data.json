@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:31:15.389609+00:00",
+ "updated": "2026-12-24T00:41:48.703057+00:00",
  "failed": [
   "RPSC",
   "RSSB",
@@ -214,7 +214,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 2
+   "tries": 3
   },
   {
    "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
@@ -289,7 +289,7 @@
    "source": "IBPS",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 2
   },
   {
    "title": "Recruitment Representation on Question Papers",
@@ -340,7 +340,7 @@
    "source": "UPSC",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 2
   },
   {
    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
@@ -370,28 +370,46 @@
    "source": "UPSC",
    "kind": "job",
    "found": "2026-12-23",
-   "tries": 1
+   "tries": 1,
+   "ai": {
+    "last_date": "",
+    "start_date": "",
+    "exam_date": "",
+    "qualification": "",
+    "age_limit": "",
+    "fee": "",
+    "posts": "",
+    "salary": "",
+    "selection": "",
+    "documents": "",
+    "syllabus": "",
+    "procedure": "",
+    "summary": ""
+   }
   },
   {
    "title": "Status of Lateral Recruitment Cases (Advertisement-wise)",
    "url": "https://upsc.gov.in/#",
    "source": "UPSC",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "Advertisements",
    "url": "https://upsc.gov.in/advertisements/",
    "source": "UPSC",
    "kind": "job",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   },
   {
    "title": "Examination Calendar",
    "url": "https://upsc.gov.in/examination-calendar/",
    "source": "UPSC",
    "kind": "soon",
-   "found": "2026-12-23"
+   "found": "2026-12-23",
+   "tries": 1
   }
  ]
 }
